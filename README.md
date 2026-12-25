@@ -50,18 +50,6 @@
 
 ---
 
-### 📊 Coding Activity & Streak
-
-
-### 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/DUSHYANT-YADAV-GAMEDEV/DUSHYANT-YADAV-GAMEDEV/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-</p>
-
-
----
-
 ### 📫 Connect With Me
 
 - **Portfolio:** [dushyant-yadav-gamedev.github.io/dushyant-yadav-portfolio](https://dushyant-yadav-gamedev.github.io/dushyant-yadav-portfolio/)
