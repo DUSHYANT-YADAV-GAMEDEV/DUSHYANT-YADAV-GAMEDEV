@@ -35,7 +35,7 @@
 | **Game Dev Portfolio** | My central hub showcasing games, demos, and dev work | [Visit Portfolio](https://dushyant-yadav-gamedev.github.io/dushyant-yadav-portfolio/) |
 | **Itch.io Games** | Playable builds from game jams and solo experiments | [Play on itch.io](https://dushyantyadav.itch.io) |
 | **3D Assets & Models** | 3D models and visual experiments | [View on Sketchfab](https://sketchfab.com/DUSHYANTYADAV) |
-| **AI Assistant & Weather App** | Utility and AI-powered programming projects | *(Link your repos here!)* |
+| **AI Assistant & Weather** | Utility and AI-powered programming projects | *(https://github.com/DUSHYANT-YADAV-GAMEDEV/Study-app-st-)* |
 
 ---
 
