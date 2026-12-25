@@ -52,13 +52,11 @@
 
 ### 📊 Coding Activity & Streak
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=DUSHYANT-YADAV-GAMEDEV&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DUSHYANT-YADAV-GAMEDEV&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
+  <img src="https://raw.githubusercontent.com/DUSHYANT-YADAV-GAMEDEV/DUSHYANT-YADAV-GAMEDEV/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </p>
+
 
 ---
 
