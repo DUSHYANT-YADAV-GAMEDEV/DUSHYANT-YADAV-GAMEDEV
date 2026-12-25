@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <h1 align="center">Hi 👋, I'm Dushyant Yadav</h1>
 <h3 align="center">Aspiring Game Developer & Programmer | MEXT (STC) Aspirant 🇯🇵</h3>
 
@@ -22,7 +20,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎮 **Game Developer & Programmer** with experience building games for **game jams** and personal projects.
+- 🎮 **Game Developer & Programmer** with experience building games in **Unity**, **Godot**, and **GDevelop** for **game jams** and personal projects.
 - 🇯🇵 Currently preparing for the **MEXT Scholarship (Specialized Training College - STC)** to study Game Development in Japan.
 - 🛠️ Beyond games, I enjoy building practical tools like **AI assistants** and **weather apps**.
 - 🧊 Exploring **3D modeling** alongside programming and game design.
@@ -37,31 +35,29 @@
 | **Game Dev Portfolio** | My central hub showcasing games, demos, and dev work | [Visit Portfolio](https://dushyant-yadav-gamedev.github.io/dushyant-yadav-portfolio/) |
 | **Itch.io Games** | Playable builds from game jams and solo experiments | [Play on itch.io](https://dushyantyadav.itch.io) |
 | **3D Assets & Models** | 3D models and visual experiments | [View on Sketchfab](https://sketchfab.com/DUSHYANTYADAV) |
-| **study timer app** | made with the help of google ai studio | *(https://github.com/DUSHYANT-YADAV-GAMEDEV/Study-app-st-)* |
+| **AI Assistant & Weather App** | Utility and AI-powered programming projects | *(Link your repos here!)* |
 
 ---
 
 ### 🛠️ Tech & Tools
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white" alt="Godot" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://skillicons.dev/icons?i=unity,godot,python,git,github,html,css&perline=8" alt="Tech Icons" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=unity,godot,python,git,github,html,css&perline=8" alt="Tech Icons" />
+  </a>
   <img height="48" src="https://img.shields.io/badge/GDevelop-4F26E9?style=for-the-badge&logo=gdevelop&logoColor=white" alt="GDevelop" />
 </p>
 
-
 ---
 
-### 📊 GitHub Stats
+### 📊 Coding Activity & Streak
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DUSHYANT-YADAV-GAMEDEV&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DUSHYANT-YADAV-GAMEDEV&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=DUSHYANT-YADAV-GAMEDEV&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DUSHYANT-YADAV-GAMEDEV&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
 </p>
 
 ---
